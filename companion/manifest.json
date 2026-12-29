@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "mpchc-mediaplayerclassic",
+	"name": "MPC-HC: Media Player Classic",
+	"shortname": "MPC",
+	"description": "Controls Media Player Classic through its web interface",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-mpchc-mediaplayerclassic.git",
+	"bugs": "https://github.com/bitfocus/companion-module-mpchc-mediaplayerclassic/issues",
+	"maintainers": [
+		{
+			"name": "Andreas H. Thomsen",
+			"email": "mc-hauge@hotmail.com"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": ["media-player-classic"],
+	"manufacturer": "MPC-HC",
+	"products": ["Media Player Classic"],
+	"keywords": ["Video", "Media", "MPC", "Windows"]
+}

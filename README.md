@@ -1,5 +1,16 @@
-# companion-module-media-player-classic
-See HELP.md and LICENSE
+# companion-module-mpchc-mediaplayerclassic
 
-**V1.0.0**
-A generic module for performing simple actions in Media Player Classic
+Bitfocus Companion module. Controls Media Player Classic through its web interface.
+
+See [HELP.md](./companion/HELP.md), [CHANGELOG.md](./companion/CHANGELOG.md) and [LICENSE](./LICENSE).
+
+## Development
+
+Requires Node.js 26 and Yarn 4 (via corepack).
+
+```sh
+yarn install
+yarn format    # prettier
+yarn test
+yarn package   # build the module package
+```
